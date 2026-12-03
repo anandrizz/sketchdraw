@@ -1,4 +1,4 @@
-# brainboard.
+# SketchDraw
 
 > A real-time collaborative whiteboard — think together, in the same canvas, at the same time.
 
@@ -6,9 +6,9 @@
 
 ---
 
-## What is Brainboard?
+## What is Sketchdraw?
 
-Brainboard is a **multiplayer canvas** that lets teams sketch, plan, and build ideas together in real time. Users can create or join rooms, draw shapes, and see every change from collaborators instantly — all backed by a persistent database so nothing is ever lost.
+Sketchdraw is a **multiplayer canvas** that lets teams sketch, plan, and build ideas together in real time. Users can create or join rooms, draw shapes, and see every change from collaborators instantly — all backed by a persistent database so nothing is ever lost.
 
 ---
 
